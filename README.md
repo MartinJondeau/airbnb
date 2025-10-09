@@ -57,5 +57,5 @@ Engineering Student in Market Finance – ESILV
 ---
 
 📂 To download the project :
-[➡️ Cliquez ici pour le fichier ZIP](./Rendu_Airbnb.zip)
+[➡️ Click here for the ZIP folder](./Rendu_Airbnb.zip)
 
